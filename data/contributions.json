@@ -1,13 +1,13 @@
 {
   "username": "kjodhpur",
-  "generated_at": "2026-12-05T22:57:43Z",
+  "generated_at": "2026-12-06T03:49:54Z",
   "range": {
-    "start": "2025-11-30",
-    "end": "2026-12-05"
+    "start": "2025-12-07",
+    "end": "2026-12-06"
   },
-  "total_contributions": 1927,
+  "total_contributions": 1928,
   "active_days": 84,
-  "avg_per_active_day": 22.9,
+  "avg_per_active_day": 23.0,
   "current_streak": {
     "length": 62,
     "start": "2026-10-05",
@@ -23,10 +23,6 @@
     "count": 63
   },
   "monthly": [
-    {
-      "month": "2025-11",
-      "total": 0
-    },
     {
       "month": "2025-12",
       "total": 0
@@ -77,45 +73,10 @@
     },
     {
       "month": "2026-12",
-      "total": 150
+      "total": 151
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -1933,8 +1894,13 @@
     },
     {
       "date": "2026-12-05",
-      "count": 29,
+      "count": 30,
       "level": 3
+    },
+    {
+      "date": "2026-12-06",
+      "count": 0,
+      "level": 0
     }
   ]
 }
